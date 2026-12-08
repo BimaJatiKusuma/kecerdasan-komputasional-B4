@@ -1,0 +1,10 @@
+Control,Competitor,Avg_Rank_Control,Avg_Rank_Competitor,Rank_Diff,Abs_Rank_Diff,z_stat,p_raw,p_bonferroni_dunn,CD_alpha,Significant,Conclusion
+ANN+ASP,DACD,4.7,2.9,-1.8,1.8,-1.3294,0.18372,1.0,3.7546,False,Tidak berbeda signifikan
+ANN+ASP,ARF,4.7,3.6,-1.1,1.1,-0.8124,0.41656,1.0,3.7546,False,Tidak berbeda signifikan
+ANN+ASP,BELS,4.7,4.8,0.1,0.1,0.0739,0.941126,1.0,3.7546,False,Tidak berbeda signifikan
+ANN+ASP,HAT,4.7,5.9,1.2,1.2,0.8863,0.375478,1.0,3.7546,False,Tidak berbeda signifikan
+ANN+ASP,ANN,4.7,6.3,1.6,1.6,1.1817,0.237333,1.0,3.7546,False,Tidak berbeda signifikan
+ANN+ASP,DT,4.7,6.4,1.7,1.7,1.2555,0.209285,1.0,3.7546,False,Tidak berbeda signifikan
+ANN+ASP,SVM+ASP,4.7,6.5,1.8,1.8,1.3294,0.18372,1.0,3.7546,False,Tidak berbeda signifikan
+ANN+ASP,SVM,4.7,6.9,2.2,2.2,1.6248,0.104204,0.937832,3.7546,False,Tidak berbeda signifikan
+ANN+ASP,DT+ASP,4.7,7.0,2.3,2.3,1.6987,0.089383,0.804445,3.7546,False,Tidak berbeda signifikan
